@@ -1,1 +1,1 @@
-[API](https://app.gitbook.com/s/K5f5xWSWCkcnwk1vF4gJ/cut-card)
+![](https://images.velog.io/images/hinyc/post/2117ddca-83eb-4a81-a20d-f911c806b11d/image.png)[API](https://app.gitbook.com/s/K5f5xWSWCkcnwk1vF4gJ/cut-card)
