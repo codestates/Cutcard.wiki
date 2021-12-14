@@ -12,4 +12,9 @@
 
 백윤서
 
+
 홍인열
+- Team Member
+- Position: Front-end
+- Github Id: [hinyc](https://github.com/hinyc)
+- E-mail: dlsduf@gmail.com
