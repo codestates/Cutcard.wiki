@@ -6,6 +6,9 @@
 
 곽예찬
 - Team Member
+- Position: Back-End
+- Github Id: [YeChan8812](https://github.com/YeChan8812)
+- E-mail: rhkr4080@naver.com
 
 백윤서
 
