@@ -3,6 +3,7 @@
 - Position: Back-End
 - Github Id: [Ohney](https://github.com/Ohney)
 - E-mail: yu633@naver.com
+- Roles: 
 
 곽예찬
 - Team Member
