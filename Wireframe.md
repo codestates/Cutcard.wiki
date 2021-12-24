@@ -24,5 +24,5 @@
 <details>
 <summary>회원가입/마이페이지</summary>
 <img width="1049" alt="스크린샷 2021-12-14 오후 1 05 31" src="https://images.velog.io/images/hinyc/post/425eb066-5c97-4ab7-a49d-50972b0bd431/image.png">
-<details>
+</details>
 
