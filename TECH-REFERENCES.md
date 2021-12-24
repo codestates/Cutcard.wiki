@@ -1,0 +1,19 @@
+# TECH REFERENCES
+|Topic|URL|
+|:---:|:---:|
+|React|https://reactjs.org/|
+|Axios|https://axios-http.com/kr/docs/intro|
+|JavaScript|https://developer.mozilla.org/ko/docs/Web/JavaScript|
+|ReactRouter|https://reactrouter.com/|
+|Styled-Components|https://styled-components.com/|
+|nodejs|https://nodejs.org/en/|
+|Express|https://expressjs.com/ko/|
+|Sequelize|https://sequelize.org/|
+|MySQL|https://www.mysql.com/|
+|JsonWebToken|https://jwt.io/|
+|EC2|https://aws.amazon.com/ko/ec2/|
+|S3|https://aws.amazon.com/ko/s3/|
+|RDS|https://aws.amazon.com/ko/rds/|
+|LoadBalancer|https://aws.amazon.com/ko/elasticloadbalancing/|
+|Route53|https://aws.amazon.com/ko/route53/|
+|CloudFront|https://aws.amazon.com/ko/cloudfront/|
