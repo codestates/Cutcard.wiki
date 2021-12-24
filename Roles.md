@@ -31,13 +31,9 @@ E-mail: rhkr4080@naver.com
 <summary>Roles</summary>
 
 - sequelize 모델 생성 및 관계 설정
-
 - tokenFunctions 작성
-
 - 수입 및 지출 추가, 수정 및 삭제 구현
-
 - 로그인시 삭제 카드 정보 전달 구현
-
 - 카드 결제일에 맞춰 카드 남은 금액에서 전달 사용 금액 차감 구현
 
 </details>
