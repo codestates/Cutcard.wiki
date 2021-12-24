@@ -2,7 +2,7 @@
 
 <details>
 <summary>전체</summary>
-<img width="1049" alt="스크린샷 2021-12-14 오후 1 05 31" src="https://images.velog.io/images/hinyc/post/b834a130-a1b1-4dc4-8d84-170ce10b299b/image.png">
+<img width="1049" alt="스크린샷 2021-12-14 오후 1 05 31" src="https://images.velog.io/images/hinyc/post/cb556a5e-2315-434b-aefd-93ec91949f46/image.png">
 </details>
 
 <details>
