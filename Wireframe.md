@@ -1,4 +1,4 @@
-### [figma](https://www.figma.com/file/yRKFQngX8sggA8rSYrww0m/Cut-Card?node-id=0%3A1)
+### [Wireframe Link](https://www.figma.com/file/yRKFQngX8sggA8rSYrww0m/Cut-Card?node-id=0%3A1)
 - 메인화면 1 (지출)
 <img width="1049" alt="스크린샷 2021-12-14 오후 1 05 31" src="https://user-images.githubusercontent.com/73841260/145931342-bca4c8fe-af56-457f-8e8a-a0a1580edec8.png">
 
