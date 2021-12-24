@@ -1,4 +1,5 @@
 # About
+<img width="350" alt="스크린샷 2021-12-14 오후 1 05 31" src="https://user-images.githubusercontent.com/87600541/147310487-3abcd1ee-b20c-44d3-aef9-3af914577176.png">
 
 월급은 통장을 스칠 뿐...
 
