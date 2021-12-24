@@ -1,4 +1,5 @@
 # About
+![로고](https://user-images.githubusercontent.com/87600541/147310487-3abcd1ee-b20c-44d3-aef9-3af914577176.png)
 
 월급은 통장을 스칠 뿐...
 
