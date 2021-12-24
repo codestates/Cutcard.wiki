@@ -1,30 +1,28 @@
 ### [Wireframe Link](https://www.figma.com/file/yRKFQngX8sggA8rSYrww0m/Cut-Card?node-id=0%3A1)
-<details>
-<summary>메인화면 1 (지출)</summary>
 
-<img width="1049" alt="스크린샷 2021-12-14 오후 1 05 31" src="https://user-images.githubusercontent.com/73841260/145931342-bca4c8fe-af56-457f-8e8a-a0a1580edec8.png">
+<details>
+<summary>전체</summary>
+<img width="1049" alt="스크린샷 2021-12-14 오후 1 05 31" src="https://images.velog.io/images/hinyc/post/b834a130-a1b1-4dc4-8d84-170ce10b299b/image.png">
 </details>
 
 <details>
-<summary>메인화면 2 (수익)</summary>
+<summary>메인화면</summary>
 
-<img width="1049" alt="스크린샷 2021-12-14 오후 1 05 42" src="https://user-images.githubusercontent.com/73841260/145931348-36eec39f-01b8-4cac-9250-78d23145df6a.png">
+<img width="1049" alt="스크린샷 2021-12-14 오후 1 05 31" src="https://images.velog.io/images/hinyc/post/2c1059e8-45d7-45d1-9c58-6ea141a83673/image.png">
+<img width="1049" alt="스크린샷 2021-12-14 오후 1 05 31" src="https://images.velog.io/images/hinyc/post/bda8a003-e392-4dac-98dc-503f9dc24075/image.png">
+<img width="1049" alt="스크린샷 2021-12-14 오후 1 05 31" src="https://images.velog.io/images/hinyc/post/5fdad486-2167-419a-9d84-31d0d056fb5a/image.png">
+<img width="1049" alt="스크린샷 2021-12-14 오후 1 05 31" src="https://images.velog.io/images/hinyc/post/008edc93-c50a-4155-bd66-3b6167d36124/image.png">
+<img width="1049" alt="스크린샷 2021-12-14 오후 1 05 31" src="https://images.velog.io/images/hinyc/post/7e3c027b-35df-4875-9b6e-a06f025faabe/image.png">
 </details>
+
 
 <details>
 <summary>로그인</summary>
-
-<img width="989" alt="스크린샷 2021-12-14 오후 4 17 32" src="https://user-images.githubusercontent.com/73841260/145951093-604a713d-a5bf-4c61-994f-faf4e1025b1a.png">
+<img width="1049" alt="스크린샷 2021-12-14 오후 1 05 31" src="https://images.velog.io/images/hinyc/post/f268bf6c-53ac-47fc-9283-8c5f430b4b82/image.png">
 </details>
 
 <details>
-<summary>회원가입</summary>
-
-<img width="1049" alt="스크린샷 2021-12-14 오후 1 05 49" src="https://user-images.githubusercontent.com/73841260/145931350-0c98d82c-dd5a-49ea-b52a-b51177261d45.png">
-</details>
-
+<summary>회원가입/마이페이지</summary>
+<img width="1049" alt="스크린샷 2021-12-14 오후 1 05 31" src="https://images.velog.io/images/hinyc/post/425eb066-5c97-4ab7-a49d-50972b0bd431/image.png">
 <details>
-<summary>마이페이지</summary>
 
-<img width="1049" alt="스크린샷 2021-12-14 오후 1 05 56" src="https://user-images.githubusercontent.com/73841260/145931351-cb590e36-b9d1-45be-b963-f86f1ba6c5da.png">
-</details>
