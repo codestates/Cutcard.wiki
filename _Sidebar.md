@@ -7,9 +7,9 @@
 - Software Requirement
     - [Requirements](https://github.com/codestates/Cutcard/wiki/Requirements)
     - [DB Schema](https://github.com/codestates/Cutcard/wiki/DB-Schema)
-    - [Prototype](https://github.com/codestates/Cutcard/wiki/Prototype)
     - [API](https://github.com/codestates/Cutcard/wiki/API)
     - [Wireframe](https://github.com/codestates/Cutcard/wiki/Wireframe)
+    - [Prototype](https://github.com/codestates/Cutcard/wiki/Prototype)
     - [Final App View](https://github.com/codestates/Cutcard/wiki/Final-App-View)
 
 - [Tech References](https://github.com/codestates/Cutcard/wiki/Tech-References)
